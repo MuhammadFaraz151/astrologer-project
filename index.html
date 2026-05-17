@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Astrology Finder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Astrology Finder</h1>
+  <p>Enter your birth details to discover your zodiac sign</p>
+
+
+  <form id="zodiacForm">
+
+    <div class="input-group">
+      <input type="text" id="name" name="firstName" placeholder="First Name" required>
+    </div>
+
+    <div class="input-group">
+      <input type="text" id="surname" name="surname" placeholder="Surname" required>
+    </div>
+
+    <div class="row">
+      <input type="number" id="date" name="date" placeholder="Date" min="1" max="31" required>
+
+      <select name="month" id="month" required>
+        <option value="">Month</option>
+        <option>January</option>
+        <option>February</option>
+        <option>March</option>
+        <option>April</option>
+        <option>May</option>
+        <option>June</option>
+        <option>July</option>
+        <option>August</option>
+        <option>September</option>
+        <option>October</option>
+        <option>November</option>
+        <option>December</option>
+      </select>
+
+      <input type="number" id="year" name="year" placeholder="Year" min="1900" max="2100" required>
+    </div>
+
+    <button id="button" type="submit">Find My Zodiac</button>
+    <button id="resetbtn" type="submit">Reset</button>
+  </form>
+  <!-- Form ends -->
+
+</div>
+
+<div class="card" id="zodiacCard">
+  <p id="text"></p>
+</div>
+
+<script src="first.js"></script>
+</body>
+</html>
